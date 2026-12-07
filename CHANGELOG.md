@@ -1,4 +1,5 @@
 # Changelog
-## 0.1.0
-- Initial preview: eight conservative phrase rules, change report, CLI,
-  library API, AI writing guide, and regression tests.
+## 0.1.1 — Proposed repair
+- Restored missing importable Python package and CLI entrypoint
+- Added conservative eight-rule phrase editor, protected spans, tests, example and AI skill guide
+- Added GitHub Actions CI and updated usage documentation
